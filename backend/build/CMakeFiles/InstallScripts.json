@@ -1,0 +1,8 @@
+{
+	"InstallScripts" : 
+	[
+		"/Users/michaelferents/Documents/DMW Project/backend/build/cmake_install.cmake",
+		"/Users/michaelferents/Documents/DMW Project/backend/build/test/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
